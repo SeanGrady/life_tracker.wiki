@@ -1,5 +1,5 @@
 Welcome to the life_tracker wiki!
 
-## Documentation
+## Additional Documentation
 
 * [[Database Documentation|Database Primary Keys, Practices and Data Assumptions]]
