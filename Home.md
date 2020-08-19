@@ -1,4 +1,7 @@
-Welcome to the life_tracker wiki!
+# LifeTracker
+## What this project is for
+
+## What this project is _not_ for
 
 ## Additional Documentation
 
