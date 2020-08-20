@@ -1,0 +1,7 @@
+While most of the popular tutorials and guides on using Flask assume that you will be using the Flask-SQLAlchemy extension to manage your application's database, I have found this to be insufficient and prefer using Flask and SQLAlchemy separately. This makes it much easier to:
+* Access SQLAlchemy's lower-level interfaces when required
+* Use SQLAlchemy's documentation for database-related issues (the Flask and Flask-SQLAlchemy documentation leaves a lot to be desired, in my opinion)
+* Structure my application the way that makes the most sense for my particular use case
+* Use the database and associated python code in contexts outside the application I'm developing -- for example, fussing around with ML algorithms or statistical analysis in random python scripts
+
+results in weirdness like whatever the heck is going on with the flask_login user_loader function. It can't be in the models.py file, because it needs to import the contextual session from crud.py, which imports base from the models.py file, which causes a circular import. So it should be in its own file (or in the flask_app/init.py or something, which is clearly wrong), but then it never gets run because before it was only getting run because UserApp was being imported from models.py so the rest of models.py got run as a side effect. This also seems clearly wrong, but splitting into its own file means I have to make sure it gets run somehow, so I import its module in its sub-package's init.py.
