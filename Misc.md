@@ -1,0 +1,1 @@
+Hypens in wiki page titles are silently replaced with spaces, so to get pages titles like [[this one|Frontend Backend Split and using Flask without Flask‐SQLAlchemy]] you need to use `‐` (`U+2010`, Hypen), as "documented" [[here|https://github.com/gollum/gollum/issues/764#issuecomment-159334607]].
