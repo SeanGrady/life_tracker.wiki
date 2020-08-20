@@ -1,1 +1,1 @@
-*[[Frontend/Backend Design Choices|Frontend Backend Split and using Flask without Flask‐SQLAlchemy]]
+* [[Frontend/Backend Design Choices|Frontend Backend Split and using Flask without Flask‐SQLAlchemy]]
