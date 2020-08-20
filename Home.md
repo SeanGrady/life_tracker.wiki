@@ -10,6 +10,7 @@ Installing Selenium? Maybe mostly self-explanatory except that I'm using chrome 
 # Additional Documentation
 ## Developer Guides and Resources
 * [[Installation|Installation For Local Development]]
+* [[Project Architecture/Design|Project Design]]
 * [[Database Documentation|Database Documentation]]
 * [[Google Forms Integration|Google Forms Integration]]
 * [[Useful Commands|Useful Commands]]
