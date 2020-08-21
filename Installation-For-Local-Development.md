@@ -16,6 +16,7 @@ pip install -e .
 
 which will install the package in setuptool's development mode.
 
+## Uninstalling
 To uninstall, you should be able to use
 
 ```
