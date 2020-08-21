@@ -3,7 +3,7 @@ Welcome to the LifeTracker Wiki!
 # Undocumented things that should be documented
 * Installing Selenium? Maybe mostly self-explanatory except that I'm using chrome and chrome's third party webdriver. Does/should that matter for tests?
 * The weirdness that happens when you try to fuss with primary keys in alembic -- there's no good solution, so recreate the database meaning:
-* the manual bits of the recreating the database with Alembic's help
+* the manual bits of the recreating the database with Alembic's help (https://alembic.sqlalchemy.org/en/latest/cookbook.html#building-an-up-to-date-database-from-scratch)
 
 # Additional Documentation
 ## Developer Guides and Resources
