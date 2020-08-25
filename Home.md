@@ -1,6 +1,6 @@
 Welcome to the LifeTracker Wiki!
 
-# Undocumented things that should be documented
+# Documentation TODO
 
 * Installing Selenium? Maybe mostly self-explanatory except that I'm using chrome and chrome's third party webdriver. Does/should that matter for tests?
 
